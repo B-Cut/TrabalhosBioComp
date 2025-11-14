@@ -1,0 +1,6 @@
+Lista de palindromos de tamanho 52:
+Começa em: 3137812
+Sequência: ATAAAAAATAAGCCCCAAAAATGTAATTACATTTTTGGGGCTTATTTTTTAT
+
+===============================
+
